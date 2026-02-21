@@ -1,0 +1,12 @@
+name: mypro
+title: mypro
+username: viha2004
+account: viha2004
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16344606
+bundleId: 11379168
+url: https://viha2004.shinyapps.io/mypro/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

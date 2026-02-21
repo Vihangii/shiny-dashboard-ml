@@ -1,0 +1,12 @@
+install.packages("shiny")
+install.packages("caret")
+install.packages("e1071")
+install.packages("rpart")
+install.packages("ggplot2")
+install.packages("rsconnect")
+install.packages("pROC")
+
+class(dt_model)
+class(log_model)
+class(nb_model)
+class(km_model)
